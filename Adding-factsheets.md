@@ -85,6 +85,8 @@ publish: true
 ---
 ```
 
+**Note** that with this format for metadata indentation and white space matter. This means that the list elements under `marketType`, `organizationType`, and `tags` should align to the left and be indented by two spaces. You can check metadata validity by switching to the `preview` tab in the github editor. If the metadata is shown in a table everything is ok, if it is shown as a code block, it is invalid.
+
 You can also delete entire blocks of `metaData` if necessary. If you don't have any organization types, you can remove the whole `organizationType` block from metaData like so:
 
 ```mdx
