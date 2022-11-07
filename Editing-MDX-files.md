@@ -77,9 +77,9 @@ This is a text block with **bold** text and *italic* text.
 You can use components (e.g. `KeyMessage` or `Image`) anywhere in the body text. Some components have opening (e.g. `<KeyMessage>`) and closing (e.g. `</KeyMessage>`) tags, others use self-closing tags (e.g. `<Image />`). Refer to the [factsheets](./Adding-factsheets) and basics wikis to see how each component works.
 
 ```mdx
-export const metaData = {
-  title: "Sample mdx page",
-}
+---
+title: Sample mdx page
+---
 
 # Sample mdx page
 
