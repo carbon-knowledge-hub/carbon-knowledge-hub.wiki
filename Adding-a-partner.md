@@ -23,7 +23,7 @@ Each partner must include at least the `partner_name` and `partner_type`.
 Logos should be stored under the [partners](../tree/main/images/partners) folder.
 
 ## Storing stories as pdfs
-Stories as pdf files should be stored under [stories](../tree/main/public/pdf/stories).
+Stories as pdf files should be stored under [stories](../tree/main/stories).
 
 ## Multiple stories per partner
 
