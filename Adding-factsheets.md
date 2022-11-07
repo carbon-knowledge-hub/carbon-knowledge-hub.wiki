@@ -20,27 +20,22 @@ To edit a factsheet click on the pencil button in the upper right corner.
 Once you have named your file, you can add the following template to get started with the content for the factsheet:
 
 ```mdx
-export const metaData = {
-  title: "Title",
-  description: "Description for SEO max. 300 characters",
-  tags: [
-    "Tag 1",
-    "Tag 2",
-  ],
-  marketType: [
-    "Market 1",
-    "Market 2",
-  ],
-  organizationType: [
-    "Organization type 1",
-    "Organization type 2",
-    "Organization type 3",
-  ],
-  level: "intermediate",
-  order: 1,
-  publish: true,
-
-}
+---
+title: Title
+description: Description for SEO (max. 300 characters)
+tags:
+  - Tag 1
+  - Tag 2
+marketType:
+  - Market 1
+  - Market 2
+organizationType:
+  - Organization type 1
+  - Organization type 2
+  - Organization type 3
+level: intermediate
+publish: true
+---
 
 # Title (should be the same as title in metaData)
 
@@ -52,11 +47,11 @@ Main text goes here.
 **Not all meta data is required.** Every factsheet should however contain at least a `title`, `description`, and a `level`. The minimum `metaData` should therefore look like this:
 
 ```mdx
-export const metaData = {
-  title: "Title",
-  description: "Description for SEO max. 300 characters",
-  level: "intermediate",
-}
+---
+title: Title
+description: Description for SEO (max. 300 characters)
+level: intermediate
+---
 ```
 
 Adding information for tags, market type, and organization type will however help with the filtering on the factsheets listing page, so it is recommended to add this information for every factsheet. An additional optional parameter is available. The `publish` option accepts either `true` or `false` and determines if the factsheet is visible on the website. 
@@ -65,50 +60,45 @@ Adding information for tags, market type, and organization type will however hel
 
 ## Editing `metaData`
 
-You can edit metaData elements, and add additional tags, market types, as well as organization types.
+You can edit metaData elements, and add additional tags, market types, as well as organization types. Note that if you want to use `:` in text you will need to wrap the text in quotation marks. If you are not using `:` in the text, you can leave out the quotation marks.
 
 ```mdx
-export const metaData = {
-  title: "Title",
-  description: "Description for SEO max. 300 characters",
-  tags: [
-    "Tag 1",
-    "Tag 2",
-    "Tag 3",
-    "Tag 4",
-    "Tag 5",
-    "Tag 6",
-  ],
-  marketType: [
-    "Market 1",
-    "Market 2",
-    "Market 3",
-  ],
-  organizationType: [
-    "Organization type 1",
-    "Organization type 2",
-  ],
-  level: "intermediate",
-  publish: true,
-}
+---
+title: Title
+description: Description for SEO (max. 300 characters)
+tags:
+  - Tag 1
+  - Tag 2
+  - Tag 3
+  - Tag 4
+  - Tag 5
+  - Tag 6
+marketType:
+  - Market 1
+  - Market 2
+  - Market 3
+organizationType:
+  - Organization type 1
+  - Organization type 2
+level: intermediate
+publish: true
+---
 ```
 
 You can also delete entire blocks of `metaData` if necessary. If you don't have any organization types, you can remove the whole `organizationType` block from metaData like so:
 
 ```mdx
-export const metaData = {
-  title: "Title",
-  description: "Description for SEO max. 300 characters",
-  tags: [
-    "Tag 1",
-    "Tag 2",
-  ],
-  marketType: [
-    "Market 1",
-    "Market 2",
-  ],
-  level: "intermediate",
-}
+---
+title: Title
+description: Description for SEO (max. 300 characters)
+tags:
+  - Tag 1
+  - Tag 2
+marketType:
+  - Market 1
+  - Market 2
+level: intermediate
+---
 ```
 
 This applies to tags, as well as market type. Adding information for tags, market type, and organization type will however help with the filtering on the factsheets listing page, so it is recommended to add this information for every factsheet.
@@ -117,23 +107,19 @@ This applies to tags, as well as market type. Adding information for tags, marke
 
 In addition to the metaData listed above, the Basics have an `order` parameter. `Order` accepts a number and enables the order in which the basics get listed.
 
-**Note** The `order` values should be specified without quotation marks.
-
 ```mdx
-export const metaData = {
-  title: "Title",
-  description: "Description for SEO max. 300 characters",
-  tags: [
-    "Tag 1",
-    "Tag 2",
-  ],
-  marketType: [
-    "Market 1",
-   "Market 2",
-  ],
-  level: "intermediate",
-  order: 1,
-}
+---
+title: Title
+description: Description for SEO max. 300 characters
+tags:
+  - Tag 1
+  - Tag 2
+marketType:
+  - Market 1
+  - Market 2
+level: intermediate
+order: 1,
+---
 ```
 
 ## Components
