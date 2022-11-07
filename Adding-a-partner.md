@@ -4,6 +4,8 @@
 2. Add a partner story as a `pdf` file under [stories](../tree/main/public/pdf/stories).
 3. Add a new row per story to the [partners.csv](../tree/main/data).
 
+**Note: Please make sure that the partner logo and story name are spelled exactly the same way in [partners.csv](../tree/main/data). This includes letter casing, and any special symbols**
+
 ## About the structure
 
 Partners data is stored in [partners.csv](../tree/main/data). To add a new partner download partners.csv and add a new row to this file. You can download the file, edit, export as csv, and upload it in the same folder with the same name (partners.csv). The following information is available for each partner:
