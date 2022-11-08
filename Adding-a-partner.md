@@ -2,7 +2,9 @@
 
 1. Add partner logo under [partners](../tree/main/images/partners) folder. The logo should be an image (`png` or `jpg`). 
 2. Add a partner story as a `pdf` file under [stories](../tree/main/stories/).
-3. Add a new row per story to the [partners.csv](../tree/main/data).
+3. Download the [partners.csv](../tree/main/data) file.
+4. Add a new row per story to the [partners.csv](../tree/main/data).
+5. Upload the updated partners.csv file under the the same directory([data folder](../tree/main/data)).
 
 **Note: Please make sure that the partner logo and story name are spelled exactly the same way in [partners.csv](../tree/main/data). This includes letter casing, and any special symbols**
 
