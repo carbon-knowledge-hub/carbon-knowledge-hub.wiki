@@ -30,4 +30,4 @@ Stories as pdf files should be stored under [stories](../tree/main/stories).
 
 ## Multiple stories per partner
 
-In the case when a partner provides more than 1 story, please add a new row for each story and repeat the `partner_name`, `partner_type` and `partner_logo`.
+In the case when a partner provides more than 1 story, please add a new row for each story and repeat the `partner_name`, `partner_type`, `partner_category`, and `partner_logo`.
