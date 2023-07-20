@@ -14,6 +14,7 @@ Partners data is stored in [partners.csv](../tree/main/data). To add a new partn
 
 * `partner_name` - Name of the partner
 * `partner_type` - `managing` (reserved for BNEF and KADIN), `contributing` (if they provide a story), or `supporting`.
+* `partner_category` - Category that will be used to filter the stories on the `/stories` page
 * `partner_logo` - Logo of partner company
 * `story_title` - Name of the story provided by this partner
 * `story_description` - Short description to be displayed under the story name
