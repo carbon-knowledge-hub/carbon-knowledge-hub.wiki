@@ -34,6 +34,7 @@ organizationType:
   - Organization type 2
   - Organization type 3
 level: intermediate
+date: 2024-01-20
 publish: true
 ---
 
@@ -56,7 +57,9 @@ level: intermediate
 
 Adding information for tags, market type, and organization type will however help with the filtering on the factsheets listing page, so it is recommended to add this information for every factsheet. An additional optional parameter is available. The `publish` option accepts either `true` or `false` and determines if the factsheet is visible on the website. 
 
-**Note** The `publish` values should be specified without quotation marks.
+**Note**: The `publish` values should be specified without quotation marks.
+
+The date should be specified in the YYYY-MM-DD format.
 
 ## Editing `metaData`
 
