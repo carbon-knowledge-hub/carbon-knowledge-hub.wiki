@@ -19,6 +19,7 @@ Partners data is stored in [partners.csv](../tree/main/data). To add a new partn
 * `story_title` - Name of the story provided by this partner
 * `story_description` - Short description to be displayed under the story name
 * `story_url`- Link to the story as a pdf file.
+* `date`- Date when the story was published.
 
 Each partner must include at least the `partner_name` and `partner_type`.
 
